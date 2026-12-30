@@ -8,7 +8,7 @@ The app can miss something. That is why saving stays locked until a person has d
 
 ## [Download Scrubbed Down for Windows](https://github.com/noarmsfourhands-lab/scrubbed-down-downloads/releases/latest/download/Scrubbed-Down-Setup.exe)
 
-This is a test version. It needs Windows 10 or 11 and about 3 GB of free space. The download is about 500 MB.
+This is a test version. It needs Windows 10 or 11 and about 3 GB of free space. The download is about 500 MB. A Mac version is still being checked and is not here yet.
 
 Pick a PC where you are allowed to install programs. Hospital and clinic PCs often block new apps, so your own PC is the safer bet.
 
@@ -28,7 +28,7 @@ The app is new, so your browser will want to know if you are sure.
 
 The app opens when you click Finish. After that, open it from the Start menu.
 
-If Windows says Smart App Control blocked it, stop there and tell us. Please do not turn Smart App Control off, because Windows may not let you turn it back on.
+If Windows says Smart App Control blocked it, stop there and tell the person who sent you the link. Please do not turn Smart App Control off, because Windows may not let you turn it back on.
 
 ### Try it
 
